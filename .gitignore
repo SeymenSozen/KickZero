@@ -1,21 +1,37 @@
+# --- 🔐 Gizli Bilgiler (ASLA GİTMEZ!) ---
+.env
+.env.*
 pip.key
-backup/*
-test/*
-*/__pycache__/*
-app.py 
+*.key
+kick_session/
+
+# --- 🏴‍☠️ Kişisel Bot ve Notlar ---
+Zoro.py
 PointsServer.py
 *.todo
-venv
+backup/
+
+# --- 🧪 Testler ---
+tests
+
+# --- 📜 Botun Ürettiği Dosyalar ---
+chat_history.txt
+*.log
+*.json
+
 # --- 📦 Paketleme Kalıntıları ---
 build/
 dist/
 *.egg-info/
 
 # --- 🐍 Python Geçici Dosyaları ---
+venv
+.venv
 __pycache__/
 *.py[cod]
 *$py.class
 
-# --- Debug ---
-Zoro.py
-*.json
+# --- 💻 Sistem ve Editör ---
+.DS_Store
+.vscode/
+.idea/

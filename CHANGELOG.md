@@ -4,6 +4,19 @@ Tüm önemli değişiklikler bu dosyada belgelenecektir.
 
 ---
 
+## [1.3.4] - 2026-12-26 🏴‍☠️
+
+### 💎 Ödül Cevabı Düzeltmesi
+- **Doğru Kanala Cevap:** `points_context` içindeki `reply()` ve `send()` metodları artık ödülün kullanıldığı kanala mesaj gönderiyor. Önceden birden fazla kanal ekliyken cevap her zaman ilk eklenen kanala gidiyordu. Tek kanallı botlarda davranış değişmedi.
+
+### 📦 Paket ve Doküman
+- **Linux Kurulumu:** `readme.md` dosyasının adı `README.md` yapıldı. Büyük/küçük harfe duyarlı sistemlerde GitHub kaynağından kurulum bu yüzden hata veriyordu.
+- **README Tamamlandı:** Yarım kalan kurulum bölümü düzeltildi; hızlı başlangıç ve gerekli bilgilerin nereden alınacağı eklendi.
+- **Gizlilik:** `.gitignore` düzenlendi; `.env` ve anahtar dosyaları kapsama alındı.
+
+### ⚠️ Not
+- Kick, Pusher `app_key` değerini değiştirdi. Bot bağlanırken `App key ... not in this cluster` hatası alıyorsanız `app_key` parametrenizi güncelleyin (nasıl bulunacağı README'de).
+
 ## [1.3.3] - 2026-08-29 🏴‍☠️
 
 ### 💎 Kanal Ödülü ve Esneklik Güncellemesi

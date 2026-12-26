@@ -14,7 +14,7 @@ if "kickzero" not in sys.modules:
     sys.modules["kickzero"] = sys.modules[__name__]
 
 __all__ = ['kickbot', 'message_context', 'decorators']
-__version__ = "1.3.3"
+__version__ = "1.3.4"
 class zerror:
     """
     ### 🇹🇷 [TR] Hata ve Log Yöneticisi (Error Logger)
@@ -547,8 +547,10 @@ class points_context:
         self.input = inner_data.get("user_input", "")
         self.color = inner_data.get("reward_background_color", "")
     async def reply(self,content:str):
-        return await self.bot.send_message(f"@{self.username} {content}")
+        return await self.send(f"@{self.username} {content}")
     async def send(self,content:str):
+        if self.channel:
+            return await self.channel.send(content)
         return await self.bot.send_message(f"{content}")
 class channel_context:
     """
